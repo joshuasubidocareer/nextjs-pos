@@ -5,7 +5,7 @@ export default async function DatabaseTestPage() {
 
     const { data, error } = await supabase
         .from("tbl_products")
-        .select("id")
+        .select("*")
         .limit(1);
 
     if (error) {
